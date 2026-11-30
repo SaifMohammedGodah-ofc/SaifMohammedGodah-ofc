@@ -1,8 +1,8 @@
+<h2 align="center">Saif Mohammed Godah</h2>
+
 <p align="center">
   <img src="./icon/lofi.gif" width="100%" alt="quiet evening"/>
 </p>
-
-<h2 align="center">Saif Mohammed Godah</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=17&duration=4500&pause=2000&color=E8A598&center=true&vCenter=true&width=480&lines=AI+%26+automation+developer;building+quiet+tools+that+do+the+heavy+lifting" alt="typing"/>
