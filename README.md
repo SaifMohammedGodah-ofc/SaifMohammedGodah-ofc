@@ -27,16 +27,6 @@ Mostly n8n, FastAPI, and LLM APIs.
 
 <br/>
 
-<h3 align="center">currently working on</h3>
-
-<p align="center">
-  <b>BotForges</b> · automation bots for everyday workflows<br/>
-  <b>CASANDRA</b> · a conversational assistant<br/>
-  <b>TraitEngine</b> · weighted, layer-based NFT generation
-</p>
-
-<br/>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=SaifMohammedGodah-ofc&hide_border=true&background=00000000&ring=E8A598&fire=F4C7B0&currStreakNum=F5E6DA&sideNums=E8C4B8&currStreakLabel=E8A598&sideLabels=B8A1A8&dates=8C7B85&stroke=4A3B47" alt="streak"/>
 </p>
