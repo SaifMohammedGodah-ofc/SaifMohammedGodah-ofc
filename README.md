@@ -1,60 +1,48 @@
-<h1 align="center">🤖 Saif Mohammed Godah aka Syn-Zero</h1>
-<h3 align="center">AI & Automation Developer • Prompt Engineer • Systems Integrator</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/focus-Automation%20%26%20Agentic%20AI-ff00ff?style=flat-square"/>
-  <img src="https://img.shields.io/badge/location-Planet%20Earth%20(UTC%2B3)-00ffff?style=flat-square"/>
+  <img src="./icon/lofi.gif" width="100%" alt="quiet evening"/>
 </p>
 
----
-
-### About Me
-🔹 Passionate about **AI systems, agentic workflows, and prompt-driven automation**.  
-🔹 Building bridges between **models**, **data**, and **human intent** using code.  
-🔹 Exploring **LangChain**, **Mistral**, **Gemini**, and **OpenAI APIs**.  
-🔹 Love integrating **n8n**, **FastAPI**, and **custom pipelines** for intelligent process automation.  
-🔹 Dream: make AI tools that empower creativity and simplify complex work.
-
----
-
-### AI Stack
+<h2 align="center">Saif Mohammed Godah</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/1.png" width="60" style="margin:6px;"/>
-  <img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/2.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/3.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/4.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/5.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/6.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/7.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/8.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/9.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/10.png" width="60" style="margin:6px;"/>
-<img src="https://raw.githubusercontent.com/SaifMohammedGodah-ofc/SaifMohammedGodah-ofc/main/icon/11.png" width="60" style="margin:6px;"/>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=17&duration=4500&pause=2000&color=E8A598&center=true&vCenter=true&width=480&lines=AI+%26+automation+developer;building+quiet+tools+that+do+the+heavy+lifting" alt="typing"/>
 </p>
 
----
-### 🔥Neural Streak🔥
+<br/>
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SaifMohammedGodah-ofc&theme=tokyonight&ring=00ffff&fire=ff00ff&currStreakNum=ffffff" alt="GitHub Streak"/>
+I work on AI systems, agentic workflows, and automation,<br/>
+connecting models, data, and people through code.<br/>
+Mostly n8n, FastAPI, and LLM APIs.
 </p>
 
----
+<br/>
 
-### Active Projects
-- **`🤖 BotForges`** — Discover powerful automation bots that streamline your workflow, boost productivity, and handle repetitive tasks so you can focus on what matters most. with our latest feature `TraitEngine` is a game changer for nft creators.
-  
-- **`👩‍🦰 CASANDRA`** — Conversational Artificial System for Adaptive Neural Dialogue & Relationship Assistance
+<p align="center">
+  <img src="https://img.shields.io/badge/-Python-f4c7b0?style=flat-square&labelColor=3b2f3f"/>
+  <img src="https://img.shields.io/badge/-FastAPI-f4c7b0?style=flat-square&labelColor=3b2f3f"/>
+  <img src="https://img.shields.io/badge/-n8n-f4c7b0?style=flat-square&labelColor=3b2f3f"/>
+  <img src="https://img.shields.io/badge/-LangChain-f4c7b0?style=flat-square&labelColor=3b2f3f"/>
+</p>
 
--  **`⚙️ TraitEngine`** — a fully customizable NFT generation system for creating unique, weighted trait collections that combines rarity control, layer-based design, and unlimited freedom. no generating limmits no ads no **BS** -> Generate. Control. Mint.
+<br/>
 
----
+<h3 align="center">currently working on</h3>
 
-### 💬 Random Thought of the Day
+<p align="center">
+  <b>BotForges</b> · automation bots for everyday workflows<br/>
+  <b>CASANDRA</b> · a conversational assistant<br/>
+  <b>TraitEngine</b> · weighted, layer-based NFT generation
+</p>
 
-![Jokes Card](https://readme-jokes.vercel.app/api?theme=tokyonight)
+<br/>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SaifMohammedGodah-ofc&hide_border=true&background=00000000&ring=E8A598&fire=F4C7B0&currStreakNum=F5E6DA&sideNums=E8C4B8&currStreakLabel=E8A598&sideLabels=B8A1A8&dates=8C7B85&stroke=4A3B47" alt="streak"/>
+</p>
 
-<h4 align="center">✨ “AI is not magic — it’s the art of teaching logic to dream.” ✨ </h4> 
+<br/>
+
+<p align="center"><i>“AI is not magic — it’s the art of teaching logic to dream.”</i></p>
+
+<p align="center"><sub>header art by Mienar</sub></p>
